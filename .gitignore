@@ -1,0 +1,70 @@
+# macOS и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Elixir и Erlang
+_build/
+deps/
+*.beam
+erl_crash.dump
+.rebar3/
+ebin/
+
+# JVM: Kotlin, Groovy, Scala
+.gradle/
+build/
+out/
+*.class
+*.jar
+
+# Rust
+target/
+
+# D
+*.o
+*.obj
+*.exe
+
+# Haskell
+dist-newstyle/
+.stack-work/
+
+# Julia
+Manifest.toml
+
+# OCaml
+*.cmi
+*.cmo
+*.cmx
+
+# Ruby
+.bundle/
+vendor/bundle/
+
+# Lua
+*.luac
+
+# Perl
+blib/
+
+# Swift
+.build/
+.swiftpm/
+
+# Nim
+nimcache/
+
+# Clojure
+.cpcache/
+
+# F#
+bin/
+obj/
+
+# Zig
+zig-cache/
+.zig-cache/
+zig-out/
