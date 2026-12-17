@@ -1,0 +1,8 @@
+* TODO Prepare report
+  DEADLINE: <2026-12-18 Fri>
+* DONE Check measurements
+  DEADLINE: <2026-12-16 Wed>
+* Notes
+  Other information.
+* TODO Review, revise; submit
+  DEADLINE: <2026-12-20 Sun>

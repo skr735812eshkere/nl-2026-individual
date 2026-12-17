@@ -1,0 +1,4 @@
+id,name,last_check,interval_days
+M01,Thermometer,2026-01-01,180
+M02,Pressure gauge,2026-10-01,180
+M03,Multimeter,2026-06-01,90

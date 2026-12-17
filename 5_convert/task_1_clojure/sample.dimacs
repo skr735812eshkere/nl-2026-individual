@@ -1,0 +1,5 @@
+c Example with an isolated vertex
+p edge 5 3
+e 1 2
+e 2 3
+e 3 4
